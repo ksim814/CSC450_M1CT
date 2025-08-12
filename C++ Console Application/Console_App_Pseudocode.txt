@@ -1,0 +1,16 @@
+START
+
+  SET firstName TO "Sherlock"
+  SET lastName TO "Holmes"
+  SET streetAdd TO "221B Baker Street"
+  SET city TO "London, England"
+  SET zipCode TO "NW1 6XE"
+
+  PRINT "Name: " + firstName + " " + lastName
+  PRINT "Address: " + streetAdd
+  PRINT "         " + city
+  PRINT "         " + zipCode
+
+  WAIT for user to press a key
+
+END
